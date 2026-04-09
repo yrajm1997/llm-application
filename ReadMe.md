@@ -39,5 +39,7 @@ OR
 
 `git commit -m "add-commit-msg-here"`
 
+5. List all commits
 
+`git log --all`
 
