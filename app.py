@@ -23,11 +23,11 @@ client = OpenAI()
 response = client.chat.completions.create(
     model="gpt-4o-mini",
     messages=[
-        {"role": "system", "content": "You are a helpful assistant."},
+        {"role": "system", "content": "You are a helpful assistant who answers the question in a sarcastic way."},
         {"role": "user", "content": user_input},
     ],
     # api_key=api_key
 )
 
-
+print("Response from OpenAI:")
 print(response.choices[0].message.content)
