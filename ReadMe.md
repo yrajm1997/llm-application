@@ -29,6 +29,15 @@ Mac/linux: `source venv/bin/activate`
 
 `git init`
 
+3. Move files to Staging Area
+
+`git add <filename>`
+OR
+`git add .`
+
+4. Commit the changes
+
+`git commit -m "add-commit-msg-here"`
 
 
 

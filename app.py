@@ -31,3 +31,5 @@ response = client.chat.completions.create(
 
 print("Response from OpenAI:")
 print(response.choices[0].message.content)
+
+print("Thank you for using the application!")
